@@ -1,0 +1,73 @@
+const initialEvents = [
+  {
+    id: 1,
+    title: "React Workshop",
+    date: "2026-08-15",
+    time: "10:00",
+    location: "Computer Lab, Kakinada",
+  },
+  {
+    id: 2,
+    title: "College Tech Fest",
+    date: "2026-08-20",
+    time: "09:30",
+    location: "College Auditorium",
+  },
+  {
+    id: 3,
+    title: "Frontend Developer Meetup",
+    date: "2026-08-25",
+    time: "14:00",
+    location: "Tech Hub, Vijayawada",
+  },
+  {
+    id: 4,
+    title: "JavaScript Coding Challenge",
+    date: "2026-09-02",
+    time: "11:00",
+    location: "Online - Google Meet",
+  },
+  {
+    id: 5,
+    title: "Project Presentation",
+    date: "2026-09-10",
+    time: "15:30",
+    location: "Seminar Hall",
+  },
+  {
+    id: 6,
+    title: "Resume Building Workshop",
+    date: "2026-09-18",
+    time: "10:30",
+    location: "Placement Cell",
+  },
+  {
+    id: 7,
+    title: "Mock Interview",
+    date: "2026-09-25",
+    time: "13:00",
+    location: "Training Room",
+  },
+  {
+    id: 8,
+    title: "Git & GitHub Workshop",
+    date: "2026-10-05",
+    time: "10:00",
+    location: "Computer Lab",
+  },
+  {
+    id: 9,
+    title: "College Sports Day",
+    date: "2026-07-20",
+    time: "08:00",
+    location: "College Ground",
+  },
+  {
+    id: 10,
+    title: "Python Seminar",
+    date: "2026-07-28",
+    time: "11:30",
+    location: "Seminar Hall",
+  },
+];
+export default initialEvents;
